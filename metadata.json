@@ -1,0 +1,5 @@
+{
+  "name": "FutApp",
+  "description": "A comprehensive soccer team management application featuring player registration, monthly payments, match evaluations, team sorting, attendance control, and tactical planning.",
+  "requestFramePermissions": []
+}
